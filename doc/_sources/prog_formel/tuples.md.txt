@@ -1,6 +1,6 @@
 (prog_formel.tuples)=
 
-# 8. Les tuples
+# 6. Les tuples
 
 <a href="https://perso.limsi.fr/pointal/_media/python:cours:mementopython3.pdf" target="_blank">Mémento Python</a>
 

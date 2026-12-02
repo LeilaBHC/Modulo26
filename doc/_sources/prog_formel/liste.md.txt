@@ -1,6 +1,6 @@
 (prog_formel.liste)=
 
-# 7. Les listes
+# 5. Les listes
 
 <a href="https://perso.limsi.fr/pointal/_media/python:cours:mementopython3.pdf" target="_blank">Mémento Python</a>  
 <a href="https://support.apple.com/fr-ch/HT201236" target="_blank">Raccourcis clavier</a>

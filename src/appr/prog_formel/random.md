@@ -1,6 +1,6 @@
 (prog_formel.random)=
 
-# 7. Hasard et nombres aléatoires
+# 8. Hasard et nombres aléatoires
 
 Le module `random` contient des fonctions permettant d'ajouter de l'aléatoire à un programme.
 

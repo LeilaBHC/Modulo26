@@ -1,4 +1,4 @@
-# 5. Les fonctions
+# 4. Les fonctions
 
 Une **fonction** est un bloc de code réutilisable auquel on donne un nom. On écrit son code une fois, puis on l'appelle autant de fois que nécessaire.
 

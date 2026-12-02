@@ -1,6 +1,6 @@
 (prog_formel.boucles)=
 
-# 6. Les boucles
+# 7. Les boucles
 
 <a href="https://perso.limsi.fr/pointal/_media/python:cours:mementopython3.pdf" target="_blank">Mémento Python</a>
 
