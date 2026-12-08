@@ -446,4 +446,4 @@ Parcourir la théorie `Theory`, en particulier pour la partie 2: `Split and join
 puis aller sur les exercices courts `Steps` et faire tous les exercices 
 <a href="https://snakify.org/fr/lessons/lists/steps/1/" target="_blank">Snakify_Les_Listes_exo</a>
 
-Attention `Big brother is watching you ! ` _(George Orwell, 1984, 1949)_
+Attention ** Big brother is watching you ! **  _(George Orwell, 1984, 1949)_
