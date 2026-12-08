@@ -395,46 +395,8 @@ print(notes)                       # [18, 15, 12, 9]
 | Compter les éléments | `len(ma_liste)` |
 | Trier | `ma_liste.sort()` |
 
-## 10. Exercice de synthèse
 
-````{admonition} Exercice 9 : la liste de courses
-:class: note
-Reprends tout ce que tu as appris :
-
-1. Crée une liste vide `courses`.
-2. Ajoute `"pain"`, `"lait"` et `"oeufs"`.
-3. Insère `"beurre"` en première position.
-4. Remplace `"lait"` par `"lait d’avoine"`.
-5. Supprime `"oeufs"`.
-6. Affiche chaque article précédé de son numéro, en commençant à `1`.
-7. Affiche le nombre d’articles.
-
-```{codeplay}
-:file: ex_liste_synthese.py
-courses = []
-...
-```
-````
-
-`````{admonition} Corrigé
-````{dropdown} <span style="color:grey">Cliquer ici pour voir la réponse</span>
-:animate: fade-in-slide-down
-```{codeplay}
-:file: ex_liste_synthese.py
-courses = []
-courses.extend(["pain", "lait", "oeufs"])
-courses.insert(0, "beurre")
-courses[2] = "lait d’avoine"
-courses.remove("oeufs")
-
-for i in range(len(courses)):
-    print(i + 1, courses[i])
-
-print(len(courses))  # 3
-```
-````
-`````
-## 11. Aller plus loin avec SNAKIFY !
+## 10. Aller plus loin avec SNAKIFY !
 
 aller sur le site suivant:
 <a href="https://snakify.org/fr/lessons/lists/" target="_blank">Snakify_Les_Listes</a>
