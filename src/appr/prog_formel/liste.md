@@ -434,3 +434,13 @@ print(len(courses))  # 3
 ```
 ````
 `````
+## 11. Tester ses connaissances avec SNAKIFY et aller plus loin!
+
+aller sur le site suivant:
+https://snakify.org/fr/lessons/lists/
+<a href="https://snakify.org/fr/lessons/lists/" target="_blank">Snakify_Les_Listes</a>
+Parcourir la théorie `Theory`, en particulier pour la partie 2: `Split and join methods`
+puis aller sur les exercices courts `Steps` et faire tous les exercices.
+<a href="https://snakify.org/fr/lessons/lists/steps/1/" target="_blank">Snakify_Les_Listes_exo</a>
+
+
