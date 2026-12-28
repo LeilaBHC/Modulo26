@@ -65,7 +65,7 @@ Cependant le programme fonctionnerait de la même manière en utilisant la fonct
 
 ````{admonition} Exercice 2
 :class: note
-Ecrivez un programme qui affiche le maximum de deux nombres entiers a et b. et testez le pour des nombres positifs et négatifs.
+Ecrivez un programme qui affiche le maximum de deux nombres entiers a et b. Testez le pour des nombres positifs et négatifs.
 
 ```{codeplay}
 :file: ex_2.py
