@@ -83,16 +83,15 @@ b = 3
 :animate: fade-in-slide-down
 ```{codeplay}
 :file: ex_2.py
-def maximum(a, b):
-    if a > b:
-        return a
-    else:
-        return b
+a = 4
+b = 3 
 
-print(maximum(3, 4)) # Affiche 4
-print(maximum(-1, -5)) # Affiche -1
+if a > b:
+    print(a) 
+else:
+    return b
+
 ```
-Cette fonction ne permet de comparer que 2 nombres mais nous verrons plus tard comment trouver le maximum dans une liste avec beaucoup de nombres 😉
 ````
 `````
 
