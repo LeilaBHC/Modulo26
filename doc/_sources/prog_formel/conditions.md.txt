@@ -89,7 +89,7 @@ b = 3
 if a > b:
     print(a) 
 else:
-    return b
+    print(b) 
 
 ```
 ````
