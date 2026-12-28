@@ -65,15 +65,16 @@ Cependant le programme fonctionnerait de la même manière en utilisant la fonct
 
 ````{admonition} Exercice 2
 :class: note
-Ecrivez la fonction maximum(a, b) qui prend 2 nombres en argument et retourne le plus grand.
+Ecrivez un programme qui affiche le maximum de deux nombres entiers a et b. et testez le pour des nombres positifs et négatifs.
 
 ```{codeplay}
 :file: ex_2.py
-def maximum(a, b):
-    ...
+# maximum entre a et b:
+a = 4
+b = 3 
 
-print(maximum(3, 4)) # Affiche 4
-print(maximum(-1, -5)) # Affiche -1
+
+
 ```
 ````
 
